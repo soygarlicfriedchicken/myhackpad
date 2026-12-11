@@ -1,7 +1,7 @@
 ---
 title: My Hackpad
 github: https://github.com/soygarlicfriedchicken/myhackpad
-description: "I just started it.... 
+description: I just started it.... 
 created at: 12/10/26
 total_time: ~20 mins
 ---
