@@ -13,3 +13,7 @@ I kind of forgot to journal yesterday which was my first day (currently writing 
 I took this screenshot yesterday just incase so like yeah..
 <img width="1917" height="1198" alt="Screenshot 2026-12-10 214114" src="https://github.com/user-attachments/assets/6f1c7604-1918-49a3-b84a-bbfae214b142" />
 
+A little selfie ;-;
+![Uploading WIN_20261210_21_41_30_Pro.jpg…]()
+
+
