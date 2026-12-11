@@ -16,5 +16,7 @@ I took this screenshot yesterday just incase so like yeah..
 A little selfie from yesterday.... ;-;
 <img width="2560" height="1440" alt="WIN_20261210_21_41_30_Pro" src="https://github.com/user-attachments/assets/a0a078da-2c37-4894-a2dd-ef175dba1573" />
 
+Total time spent: Less than 1h...unfortunately
+
 
 
